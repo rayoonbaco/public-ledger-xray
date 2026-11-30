@@ -1,0 +1,8 @@
+__pycache__/
+runtime/
+*.pyc
+.env
+.env.*
+BELLAVIA_AND_LINKEDIN.md
+LAUNCH_BRIEF.md
+live-probe.json
