@@ -17,3 +17,9 @@ Actual test log: launch-tests.txt, eight unittest methods passed. At 1440, 1280 
 
 ## Current verdict: CONDITIONAL
 Map-first demo local component checks PASS; actual hosted journey NOT TESTED; live source refresh NOT TESTED (prior network probes failed); full archive and funding reconciliation NOT ESTABLISHED. Launch as explicitly scoped curated prototype only after actual visitor verification, not as live audit. No outreach sent.
+
+
+## November 30, 2026 final candidate
+E14 citation: original State Department December 2024 fact sheet https://2021-2025.state.gov/wp-content/uploads/2024/11/PEPFAR-Program-Results-Fact-Sheet-December-2024.pdf#page=1 returned HTTP 403 in public inspection. HIV.gov reproduces the same reported 20.6 million / 55 countries / September 30, 2024 figures: https://www.hiv.gov/federal-response/pepfar-global-aids/pepfar. Historical date and limitations unchanged. Public Source Watch explicitly disabled on rayoonbaco.github.io; local monitor unchanged. Prior deployed inspection 283 PASS, 1 NOT SUPPORTED, 33/36 links reachable; not a result for this candidate.
+
+Candidate test results: 8 original suites PASS in Linux Chromium (21.283 s); 1 additional browser suite PASS at 1440, 1280, 390 using controlled hostname substitution and unmodified nonpublic HTML. E14 CSV/JSON citation and provenance match. Real public navigation from this sandbox was blocked by browser policy; live candidate deployment and citation accessibility on Windows remain NOT TESTED. Release verdict CONDITIONAL.
