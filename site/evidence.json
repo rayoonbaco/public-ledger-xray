@@ -1,7 +1,7 @@
 [
   {
     "id": "E01",
-    "claim": "USAID.com is an official live agency database.",
+    "claim": "Who operates USAID.com, and what does the archive contain?",
     "headline": "Archive, not agency",
     "finding": "Republic of Good describes 1,552 project records and 30,000+ archived pages; deeper records require an account.",
     "limit": "Publisher-reported inventory, not independently counted or fully ingested.",
@@ -18,7 +18,7 @@
   },
   {
     "id": "E02",
-    "claim": "$169 billion was spent in four years.",
+    "claim": "Can the reported $169 billion four-year total be verified?",
     "headline": "Total not reconciled",
     "finding": "FY2021–2024 is our provisional scope; no verified transaction extract establishes this total.",
     "limit": "Appropriations, obligations and disbursements are different measures.",
@@ -35,7 +35,7 @@
   },
   {
     "id": "E03",
-    "claim": "$550 million was stolen in a bribery scheme.",
+    "claim": "What did the $550 million bribery case establish?",
     "headline": "Bribery established; loss not quantified",
     "finding": "DOJ announced four guilty pleas involving at least 14 prime contracts worth more than $550 million.",
     "limit": "The headline contract value is not cash paid or proven taxpayer loss. The underlying court filing also lists three contracts that were not awarded; see E16.",
@@ -52,7 +52,7 @@
   },
   {
     "id": "E04",
-    "claim": "$30.2 billion in Ukraine aid disappeared.",
+    "claim": "What did auditors find about $30.2 billion in Ukraine aid?",
     "headline": "Oversight deficiencies, not proven disappearance",
     "finding": "GAO reports $30.2B managed by USAID and disbursed by December 2024; it identified 161 unusual increases among 5,121 changes reviewed. GAO also reported that cancellation or transfer of oversight contracts reduced U.S. oversight.",
     "limit": "Anomaly counts are not fraud counts; reimbursements funded eligible government salaries and benefits.",
@@ -69,7 +69,7 @@
   },
   {
     "id": "E05",
-    "claim": "The shutdown saved $79.1 billion.",
+    "claim": "Do $79.1 billion in terminated award obligations represent savings?",
     "headline": "Obligations are not savings",
     "finding": "GAO reports 6,780 of 7,510 awards terminated; $79.1B in cumulative obligations on terminated awards versus $52.1B active.",
     "limit": "Award obligations accumulated from 2015 onward; net avoided costs and settlement liabilities are not established by these figures.",
@@ -86,7 +86,7 @@
   },
   {
     "id": "E06",
-    "claim": "Every termination was supported by a documented evaluation.",
+    "claim": "How well were award termination decisions documented?",
     "headline": "Decision documentation gap",
     "finding": "GAO found State lacked documented decision standards and complete award and workforce data; State agreed with three recommendations.",
     "limit": "Does not establish that every termination was unjustified or quantify losses.",
@@ -103,7 +103,7 @@
   },
   {
     "id": "E08",
-    "claim": "Projected deaths from aid cuts have already occurred.",
+    "claim": "What does the study project about mortality after aid cuts?",
     "headline": "Projection is not observed mortality",
     "finding": "A 2025 Lancet study used retrospective data and forecasting to estimate mortality under defunding scenarios through 2030.",
     "limit": "Model-dependent projections are not observed deaths; attribution and assumptions require review.",
@@ -120,7 +120,7 @@
   },
   {
     "id": "E09",
-    "claim": "The executive review was a criminal investigation.",
+    "claim": "What was the purpose of the executive review?",
     "headline": "Policy review, distinct from prosecution",
     "finding": "Executive Order 14169 directed a 90-day pause and review for efficiency and alignment with foreign policy.",
     "limit": "Stated policy rationale does not prove agency-wide fraud or resolve legal authority disputes.",
@@ -137,7 +137,7 @@
   },
   {
     "id": "E10",
-    "claim": "All funding changes were executive actions alone.",
+    "claim": "What role did Congress play in funding changes?",
     "headline": "Congress also enacted rescissions",
     "finding": "Public Law 119-28, approved July 24, 2025, rescinded specified budget authority.",
     "limit": "Rescission of budget authority is not a calculation of actual cash savings or legal validation of every action.",
@@ -155,7 +155,7 @@
   {
     "id": "E11",
     "topic": "Investigations",
-    "claim": "A clean audit proves no misconduct occurred.",
+    "claim": "What does a clean financial audit establish?",
     "headline": "A clean opinion has a limited scope",
     "finding": "The FY2023 and FY2024 statements received unmodified opinions. FY2024 had no identified material weaknesses in financial reporting, but had two significant deficiencies.",
     "limit": "Financial statement opinions do not measure every program outcome or rule out individual fraud.",
@@ -172,7 +172,7 @@
   {
     "id": "E12",
     "topic": "Investigations",
-    "claim": "Financial accountability ended when aid administration stopped.",
+    "claim": "How did oversight continue after restructuring?",
     "headline": "Investigations continued in 2026",
     "finding": "For April–September 2026, OIG reported 11 convictions, 19 investigations closed and approximately $2.5 million in monetary results.",
     "limit": "OIG covers multiple foreign assistance entities; monetary results are not necessarily cash recovered or losses from 2021–24.",
@@ -189,7 +189,7 @@
   {
     "id": "E13",
     "topic": "Shutdown",
-    "claim": "The 2026 financial audit proves missing money was stolen.",
+    "claim": "What did the FY2026 financial audit establish?",
     "headline": "Auditors could not express an opinion",
     "finding": "The FY2026 independent audit found three material weaknesses and two significant deficiencies; the auditor lacked adequate evidence to issue an opinion.",
     "limit": "A disclaimer is not a finding of theft. OIG issued no recommendations because of operating status and management response.",
@@ -206,7 +206,7 @@
   {
     "id": "E14",
     "topic": "Outcomes",
-    "claim": "There is no evidence of health services delivered through U.S. foreign assistance.",
+    "claim": "What health services did foreign assistance programs report delivering?",
     "headline": "Reported delivery of HIV treatment",
     "finding": "The State Department reported that PEPFAR supported treatment for 20.6 million people as of September 30, 2024, across 55 countries.",
     "limit": "This is a multi-agency program-reported service measure, not an independent USAID-only impact or cost-effectiveness estimate.",
@@ -223,7 +223,7 @@
   {
     "id": "E15",
     "topic": "Law",
-    "claim": "The FY2024 foreign assistance budget equals USAID spending.",
+    "claim": "How does the FY2024 foreign assistance budget differ from USAID spending?",
     "headline": "Congressional budget scope matters",
     "finding": "CRS reported approximately $72.27 billion in FY2024 enacted foreign assistance funding, including emergency funding and multiple agencies and programs.",
     "limit": "This is broader enacted funding, not USAID cash disbursements. It cannot reconcile the proposed $169 billion total.",
